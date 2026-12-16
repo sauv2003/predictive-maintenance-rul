@@ -1,0 +1,27 @@
+{
+    "dataset": "NASA C-MAPSS FD001",
+    "target": "RUL_capped",
+    "RUL_cap": 125,
+    "selected_sensors": [
+        "sensor_2",
+        "sensor_3",
+        "sensor_4",
+        "sensor_6",
+        "sensor_7",
+        "sensor_8",
+        "sensor_9",
+        "sensor_11",
+        "sensor_12",
+        "sensor_13",
+        "sensor_14",
+        "sensor_15",
+        "sensor_17",
+        "sensor_20",
+        "sensor_21"
+    ],
+    "feature_count": 64,
+    "model": "XGBoost",
+    "feature_configuration": "Raw + Lag + Difference",
+    "validation_split": "GroupShuffleSplit by engine",
+    "random_state": 42
+}
